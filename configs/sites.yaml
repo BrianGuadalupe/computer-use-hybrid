@@ -15,6 +15,20 @@ sites:
     rate_limit: 5000
     requires_javascript: true
     discovered: false
+  zara:
+    name: zara
+    type: retailer
+    domains:
+      - zara.com
+    search_url: null
+    selectors:
+      price: .price-current__amount .money-amount__main
+      product_name: .product-detail-info__header-name
+      cookie_accept: null
+    rate_limit: 5000
+    requires_javascript: true
+    discovered: true
+    discovered_at: 2026-01-17T16:58:39.564Z
 
 # Auto-discovered sites will be appended below this line
 # --- AUTO-DISCOVERED SITES ---
