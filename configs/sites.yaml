@@ -1,0 +1,25 @@
+# Site Configuration for Hybrid Scraper
+# Sites can be manually configured or auto-discovered by the AI agent
+
+sites:
+  google:
+    name: "Google Shopping"
+    type: "search_engine"
+    domains:
+      - "google.com"
+    search_url: "https://www.google.com/search?q={query}&tbm=shop"
+    selectors:
+      result_container: "[data-docid]"
+      price: ".a8Pemb"
+      product_name: ".tAxDx"
+    rate_limit: 5000
+    requires_javascript: true
+    discovered: false
+
+# Auto-discovered sites will be appended below this line
+# --- AUTO-DISCOVERED SITES ---
+
+defaults:
+  rate_limit: 5000
+  timeout: 30000
+  retry_count: 2
